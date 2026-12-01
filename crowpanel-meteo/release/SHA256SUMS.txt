@@ -1,0 +1,2 @@
+fe0eda74ae00da904f5ce06d41375dcd93de629a66a5054eec52a8bff7b2546e  meteo-crowpanel7-full.bin
+8364d672e23c1996053366d6788856cfcf81228afe4ab6990c5addd24244d2d1  meteo-crowpanel7-app.bin
